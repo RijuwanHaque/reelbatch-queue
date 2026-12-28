@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ReelBatch Queue</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <small>REELBATCH / QUEUE</small>
+        <h1>Clip playlist</h1>
+        <p>Preview local videos and arrange your screening order.</p>
+      </header>
+      <section>
+        <label>
+          Choose one or more videos
+          <input type="file" multiple accept="video/*" />
+        </label>
+        <div class="row">
+          <button id="demo" class="alt">Load sample list</button>
+          <button id="save">Export playlist</button>
+          <button id="clear" class="alt">Clear</button>
+        </div>
+        <details>
+          <summary>Restore playlist or plan screening times</summary>
+          <label>
+            Restore exported JSON
+            <input id="restore" type="file" accept=".json" />
+          </label>
+          <p>Choose the matching videos again to reconnect previews.</p>
+          <div class="row">
+            <label>
+              First screening
+              <input type="datetime-local" id="start" />
+            </label>
+            <label>
+              Gap in minutes
+              <input type="number" id="gap" value="15" min="1" max="1440" />
+            </label>
+          </div>
+        </details>
+        <p role="status" id="status"></p>
+        <label class="continuous">
+          <input id="autoplay" type="checkbox" />
+          Play next linked clip automatically
+        </label>
+        <p id="now" aria-live="polite"></p>
+        <video hidden controls style="width: 100%; max-height: 300px"></video>
+        <output></output>
+        <div id="list"></div>
+        <p>
+          Playlist exports contain names, order, captions and optional screening
+          times. The videos stay on your device.
+        </p>
+      </section>
+      <footer>Works offline · No account needed</footer>
+    </main>
+    <script src="core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
