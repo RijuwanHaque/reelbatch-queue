@@ -27,7 +27,7 @@ function restoreList(data) {
       throw Error("Check the order and filenames in this playlist.");
     if (
       item.caption !== undefined &&
-      (typeof item.caption !== "string" || item.caption.length > 500)
+      (typeof item.caption !== "string" || item.caption.length > 2200)
     )
       throw Error("Invalid caption");
     return {

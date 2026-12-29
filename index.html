@@ -3,28 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>ReelBatch Queue</title>
+    <title>ReelBatch Studio</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main>
       <header>
-        <small>REELBATCH / QUEUE</small>
-        <h1>Clip playlist</h1>
-        <p>Preview local videos and arrange your screening order.</p>
+        <small><i aria-hidden="true"></i> ReelBatch <b>STUDIO</b></small>
+        <label class="pick">＋ Add videos<input aria-label="Add videos" type="file" multiple accept="video/*" /></label>
+        
       </header>
-      <section>
-        <label>
-          Choose one or more videos
-          <input type="file" multiple accept="video/*" />
-        </label>
+      <p id="activity" role="status"></p><section id="studio">
+       <div class="monitor"><div class="eyebrow"><span>◉ &nbsp; PREVIEW</span><span id="take">SAMPLE 01</span></div><div id="stage"><div id="guidelines" hidden></div>
+       <div id="scenery" aria-hidden="true"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+<defs><radialGradient id="bg"><stop stop-color="#49337c"/><stop offset="1" stop-color="#171531"/></radialGradient><linearGradient id="ribbon" x2="1" y2=".35"><stop stop-color="#ffae71"/><stop offset=".26" stop-color="#fb6982"/><stop offset=".47" stop-color="#bf8fff"/><stop offset=".71" stop-color="#8aa4ff"/><stop offset="1" stop-color="#ff8b79"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#bg)"/><g stroke="url(#ribbon)" stroke-width="1.4" fill="none"><path d="M-70 240.0 C90 395.0 120 -155.0 332 184.0 S470 330.0 710 15.0"/><path d="M-70 237.6 C90 392.5 120 -148.7 332 183.2 S470 324.3 710 18.7"/><path d="M-70 235.2 C90 389.9 120 -142.5 332 182.3 S470 318.7 710 22.3"/><path d="M-70 232.8 C90 387.4 120 -136.2 332 181.5 S470 313.0 710 26.0"/><path d="M-70 230.4 C90 384.9 120 -129.9 332 180.6 S470 307.3 710 29.7"/><path d="M-70 228.0 C90 382.3 120 -123.7 332 179.8 S470 301.7 710 33.4"/><path d="M-70 225.5 C90 379.8 120 -117.4 332 178.9 S470 296.0 710 37.0"/><path d="M-70 223.1 C90 377.3 120 -111.1 332 178.1 S470 290.4 710 40.7"/><path d="M-70 220.7 C90 374.8 120 -104.9 332 177.3 S470 284.7 710 44.4"/><path d="M-70 218.3 C90 372.2 120 -98.6 332 176.4 S470 279.0 710 48.1"/><path d="M-70 215.9 C90 369.7 120 -92.3 332 175.6 S470 273.4 710 51.7"/><path d="M-70 213.5 C90 367.2 120 -86.1 332 174.7 S470 267.7 710 55.4"/><path d="M-70 211.1 C90 364.6 120 -79.8 332 173.9 S470 262.0 710 59.1"/><path d="M-70 208.7 C90 362.1 120 -73.6 332 173.0 S470 256.4 710 62.8"/><path d="M-70 206.3 C90 359.6 120 -67.3 332 172.2 S470 250.7 710 66.4"/><path d="M-70 203.9 C90 357.0 120 -61.0 332 171.3 S470 245.1 710 70.1"/><path d="M-70 201.4 C90 354.5 120 -54.8 332 170.5 S470 239.4 710 73.8"/><path d="M-70 199.0 C90 352.0 120 -48.5 332 169.7 S470 233.7 710 77.5"/><path d="M-70 196.6 C90 349.5 120 -42.2 332 168.8 S470 228.1 710 81.1"/><path d="M-70 194.2 C90 346.9 120 -36.0 332 168.0 S470 222.4 710 84.8"/><path d="M-70 191.8 C90 344.4 120 -29.7 332 167.1 S470 216.7 710 88.5"/><path d="M-70 189.4 C90 341.9 120 -23.4 332 166.3 S470 211.1 710 92.2"/><path d="M-70 187.0 C90 339.3 120 -17.2 332 165.4 S470 205.4 710 95.8"/><path d="M-70 184.6 C90 336.8 120 -10.9 332 164.6 S470 199.8 710 99.5"/><path d="M-70 182.2 C90 334.3 120 -4.6 332 163.8 S470 194.1 710 103.2"/><path d="M-70 179.8 C90 331.7 120 1.6 332 162.9 S470 188.4 710 106.9"/><path d="M-70 177.3 C90 329.2 120 7.9 332 162.1 S470 182.8 710 110.5"/><path d="M-70 174.9 C90 326.7 120 14.2 332 161.2 S470 177.1 710 114.2"/><path d="M-70 172.5 C90 324.2 120 20.4 332 160.4 S470 171.4 710 117.9"/><path d="M-70 170.1 C90 321.6 120 26.7 332 159.5 S470 165.8 710 121.6"/><path d="M-70 167.7 C90 319.1 120 33.0 332 158.7 S470 160.1 710 125.2"/><path d="M-70 165.3 C90 316.6 120 39.2 332 157.9 S470 154.5 710 128.9"/><path d="M-70 162.9 C90 314.0 120 45.5 332 157.0 S470 148.8 710 132.6"/><path d="M-70 160.5 C90 311.5 120 51.7 332 156.2 S470 143.1 710 136.3"/><path d="M-70 158.1 C90 309.0 120 58.0 332 155.3 S470 137.5 710 139.9"/><path d="M-70 155.7 C90 306.4 120 64.3 332 154.5 S470 131.8 710 143.6"/><path d="M-70 153.3 C90 303.9 120 70.5 332 153.6 S470 126.1 710 147.3"/><path d="M-70 150.8 C90 301.4 120 76.8 332 152.8 S470 120.5 710 151.0"/><path d="M-70 148.4 C90 298.9 120 83.1 332 152.0 S470 114.8 710 154.6"/><path d="M-70 146.0 C90 296.3 120 89.3 332 151.1 S470 109.2 710 158.3"/><path d="M-70 143.6 C90 293.8 120 95.6 332 150.3 S470 103.5 710 162.0"/><path d="M-70 141.2 C90 291.3 120 101.9 332 149.4 S470 97.8 710 165.7"/><path d="M-70 138.8 C90 288.7 120 108.1 332 148.6 S470 92.2 710 169.3"/><path d="M-70 136.4 C90 286.2 120 114.4 332 147.7 S470 86.5 710 173.0"/><path d="M-70 134.0 C90 283.7 120 120.7 332 146.9 S470 80.8 710 176.7"/><path d="M-70 131.6 C90 281.1 120 126.9 332 146.0 S470 75.2 710 180.4"/><path d="M-70 129.2 C90 278.6 120 133.2 332 145.2 S470 69.5 710 184.0"/><path d="M-70 126.7 C90 276.1 120 139.5 332 144.4 S470 63.9 710 187.7"/><path d="M-70 124.3 C90 273.6 120 145.7 332 143.5 S470 58.2 710 191.4"/><path d="M-70 121.9 C90 271.0 120 152.0 332 142.7 S470 52.5 710 195.1"/><path d="M-70 119.5 C90 268.5 120 158.3 332 141.8 S470 46.9 710 198.7"/><path d="M-70 117.1 C90 266.0 120 164.5 332 141.0 S470 41.2 710 202.4"/><path d="M-70 114.7 C90 263.4 120 170.8 332 140.1 S470 35.5 710 206.1"/><path d="M-70 112.3 C90 260.9 120 177.0 332 139.3 S470 29.9 710 209.8"/><path d="M-70 109.9 C90 258.4 120 183.3 332 138.5 S470 24.2 710 213.4"/><path d="M-70 107.5 C90 255.8 120 189.6 332 137.6 S470 18.6 710 217.1"/><path d="M-70 105.1 C90 253.3 120 195.8 332 136.8 S470 12.9 710 220.8"/><path d="M-70 102.7 C90 250.8 120 202.1 332 135.9 S470 7.2 710 224.5"/><path d="M-70 100.2 C90 248.3 120 208.4 332 135.1 S470 1.6 710 228.1"/><path d="M-70 97.8 C90 245.7 120 214.6 332 134.2 S470 -4.1 710 231.8"/><path d="M-70 95.4 C90 243.2 120 220.9 332 133.4 S470 -9.8 710 235.5"/><path d="M-70 93.0 C90 240.7 120 227.2 332 132.6 S470 -15.4 710 239.2"/><path d="M-70 90.6 C90 238.1 120 233.4 332 131.7 S470 -21.1 710 242.8"/><path d="M-70 88.2 C90 235.6 120 239.7 332 130.9 S470 -26.7 710 246.5"/><path d="M-70 85.8 C90 233.1 120 246.0 332 130.0 S470 -32.4 710 250.2"/><path d="M-70 83.4 C90 230.5 120 252.2 332 129.2 S470 -38.1 710 253.9"/><path d="M-70 81.0 C90 228.0 120 258.5 332 128.3 S470 -43.7 710 257.5"/><path d="M-70 78.6 C90 225.5 120 264.8 332 127.5 S470 -49.4 710 261.2"/><path d="M-70 76.1 C90 223.0 120 271.0 332 126.7 S470 -55.1 710 264.9"/><path d="M-70 73.7 C90 220.4 120 277.3 332 125.8 S470 -60.7 710 268.6"/><path d="M-70 71.3 C90 217.9 120 283.6 332 125.0 S470 -66.4 710 272.2"/><path d="M-70 68.9 C90 215.4 120 289.8 332 124.1 S470 -72.0 710 275.9"/><path d="M-70 66.5 C90 212.8 120 296.1 332 123.3 S470 -77.7 710 279.6"/><path d="M-70 64.1 C90 210.3 120 302.3 332 122.4 S470 -83.4 710 283.3"/><path d="M-70 61.7 C90 207.8 120 308.6 332 121.6 S470 -89.0 710 286.9"/><path d="M-70 59.3 C90 205.2 120 314.9 332 120.7 S470 -94.7 710 290.6"/><path d="M-70 56.9 C90 202.7 120 321.1 332 119.9 S470 -100.4 710 294.3"/><path d="M-70 54.5 C90 200.2 120 327.4 332 119.1 S470 -106.0 710 298.0"/><path d="M-70 52.0 C90 197.7 120 333.7 332 118.2 S470 -111.7 710 301.6"/><path d="M-70 49.6 C90 195.1 120 339.9 332 117.4 S470 -117.3 710 305.3"/><path d="M-70 47.2 C90 192.6 120 346.2 332 116.5 S470 -123.0 710 309.0"/><path d="M-70 44.8 C90 190.1 120 352.5 332 115.7 S470 -128.7 710 312.7"/><path d="M-70 42.4 C90 187.5 120 358.7 332 114.8 S470 -134.3 710 316.3"/><path d="M-70 40.0 C90 185.0 120 365.0 332 114.0 S470 -140.0 710 320.0"/></g></svg></div><video hidden controls playsinline></video>
+       <button id="guides" aria-pressed="false">Grid</button><span id="position">DEMO</span>
+       <button id="animate" aria-label="Play demo">▶</button>
+       
+       </div>
+       <div id="rail" hidden><button id="prev" aria-label="Previous clip">‹</button><div id="scrub"></div><button id="forward" aria-label="Next clip">›</button></div>
+       <div id="film" hidden><span id="clock">0.0s</span><input type="range" id="seek" aria-label="Video position" min="0" max="1000" value="0"><button id="speed" class="alt">1×</button></div>
+<div id="palettes" aria-label="Demo colours"><button aria-pressed="true">Dusk</button><button aria-pressed="false">Lagoon</button><button aria-pressed="false">Solar</button></div></div>
+<div class="inspector"><div class="eyebrow">STUDIO &nbsp; / &nbsp; 01</div><h2 id="studioTitle">Start a batch</h2><p id="intro">Choose videos together. Give each reel its own description and place in the queue.</p><button id="importMore">＋ Select videos</button><div id="editing"><button id="frame" class="alt">9:16</button><button id="loop">↻ <span>Loop</span></button></div>
+<div id="compose">
+       <label class="desc">Reel description<textarea maxlength="2200" rows="2" id="live" placeholder="Description and #hashtags"></textarea></label>
+       </div>
+       <button class="alt" hidden id="applyAll">Apply description to all unposted reels</button>
+       <button hidden id="reviewBatch">Review reels</button><button class="alt" id="openQueue" hidden>Manage batch →</button>
+       <button class="post" id="quickPost" hidden>Share this clip</button><button class="alt" hidden id="fallback">Save &amp; share via Gallery</button>
+       <button class="post" hidden id="advance">Mark posted &amp; preview next</button>
+       <p id="studioInfo" role="status"></p><div id="note">Each video is a separate reel.</div></div>
+      </section>
+<section id="queuePage" hidden><h1>Reel queue</h1><p id="empty">Add videos above to arrange your reels.</p>
+        
+        <details class="tools"><summary>Queue tools &amp; posting times</summary>
         <div class="row">
           <button id="demo" class="alt">Load sample list</button>
           <button id="save">Export playlist</button>
           <button id="clear" class="alt">Clear</button>
         </div>
         <details>
-          <summary>Restore playlist or plan screening times</summary>
+          <summary>Import or set times</summary>
           <label>
             Restore exported JSON
             <input id="restore" type="file" accept=".json" />
@@ -32,7 +52,7 @@
           <p>Choose the matching videos again to reconnect previews.</p>
           <div class="row">
             <label>
-              First screening
+              First post · local time
               <input type="datetime-local" id="start" />
             </label>
             <label>
@@ -41,23 +61,58 @@
             </label>
           </div>
         </details>
-        <p role="status" id="status"></p>
         <label class="continuous">
           <input id="autoplay" type="checkbox" />
           Play next linked clip automatically
         </label>
-        <p id="now" aria-live="polite"></p>
-        <video hidden controls style="width: 100%; max-height: 300px"></video>
-        <output></output>
+        </details><p role="status" id="status"></p><p id="now" aria-live="polite"></p>
+
+        <output tabindex="-1"></output>
+        <div id="panel" hidden>
+<div id="route"></div><div id="counts"></div>
+<progress id="totalProgress" value="0" max="1" aria-label="Batch progress"></progress>
+<div id="current" role="status"></div>
+<button id="prepare" hidden>Prepare All · Gallery</button>
+<button id="setup" hidden>Connect for Upload All →</button>
+<button class="alt" hidden id="editBatch">Review descriptions</button><button hidden id="series">Upload All</button>
+<button id="retry" hidden>Retry failed</button>
+<button id="cancelCopies" hidden>Stop after current copy</button>
+</div><button hidden id="batch">Schedule pending reels</button>
+        <p id="feedback" role="status"></p>
         <div id="list"></div>
-        <p>
-          Playlist exports contain names, order, captions and optional screening
-          times. The videos stay on your device.
+        <p class="fine">
+          Exports include the plan and captions only. Reconnect videos after importing. Keep the app open during a batch. Closing it clears the current queue. The History tab keeps recent outcomes on this phone.
         </p>
       </section>
-      <footer>Works offline · No account needed</footer>
+            <section id="method" hidden><h1>Posting</h1>
+        <label>Posting method
+          <select id="mode">
+            <option value="personal">Personal · Instagram app</option>
+            <option value="pro">Creator / Business · Instagram app</option>
+            <option value="api">Creator / Business · Meta API</option>
+          </select>
+        </label>
+        <p id="hint">Prepare All saves videos in Movies/ReelBatch. Each Reel needs final confirmation. Open the right account in Instagram first. Choose Reel, paste the copied caption and tap Share. Return here to mark it posted.</p>
+        <div id="advanced" hidden>
+          <p>Connect a Creator or Business profile linked to a Facebook Page. Use your own Facebook Graph user token with publishing permission. Leave the numeric ID blank to find linked profiles. Keep Studio open for Upload All.</p>
+          <button id="connect" class="alt">Connect Meta account</button>
+          <p role="status" id="account"></p>
+        </div>
+<button id="backToVideo">Continue to studio →</button><button class="alt" id="toQueue">Go to Queue</button></section>
+<section id="history" hidden><h1>History</h1><p>Last 100 results on this device. A handoff to Instagram is recorded separately from a confirmed post.</p>
+<select id="historyFilter" aria-label="Filter history"><option value="all">All results</option><option value="done">Posted</option><option value="error">Failed or uncertain</option><option value="ready">Gallery copies</option><option value="sent">Sent to Instagram</option></select>
+<div id="results"></div><button id="wipe" class="alt">Clear history</button></section><nav id="dock" aria-label="Workspace">
+<button data-page="studio"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="M10 8l6 4-6 4z"/></svg>Studio</button>
+<button data-page="queuePage"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="5" rx="2"/><rect x="4" y="11" width="16" height="5" rx="2"/><path d="M6 20h12"/></svg>Queue</button>
+<button data-page="method"><svg viewBox="0 0 24 24"><path d="M4 14v6h16v-6M12 16V3m-6 6 6-6 6 6"/></svg>Posting</button><button data-page="history"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>History</button></nav>
     </main>
-    <script src="core.js"></script>
-    <script src="app.js"></script>
-  </body>
+  <dialog id="review" aria-labelledby="batchTitle">
+<div class="reviewTop"><button id="closeReview" class="alt" aria-label="Close review">×</button><small>REELBATCH &nbsp; / &nbsp; PUBLISH</small><h2 id="batchTitle"></h2>
+<p id="destination"></p></div>
+<div class="reviewBody">
+<fieldset><legend>Descriptions</legend><label><input type="radio" name="layout" id="individual" checked> Separate</label><label><input type="radio" name="layout" id="shared"> Same for all</label></fieldset>
+<label id="sharedBox" hidden>Shared description<textarea rows="3" maxlength="2200" id="common" placeholder="One description for every video"></textarea></label>
+<p id="summaryText"></p><div id="entries"></div></div>
+<div class="reviewBottom"><button class="alt" id="keep">Save edits</button><button id="startAll">Publish all</button></div>
+</dialog><script src="core.js"></script><script src="app.js"></script></body>
 </html>
