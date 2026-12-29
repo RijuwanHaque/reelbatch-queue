@@ -14,11 +14,11 @@ android {
     kotlinOptions { jvmTarget = "17" }
 
     defaultConfig {
-        applicationId = "com.reelbatch.queue"
+        applicationId = "com.reelbatch.studio"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.2.0"
+        versionCode = 8
+        versionName = "2.6.0"
     }
 }
 
